@@ -1,0 +1,11 @@
+repo_name,stars,forks,commits,open_issues,language,fork_ratio,issue_per_commit,popularity_score
+pytorch,94850,17956,3486,112,C++,0.189,0.032,53509.0
+pandas,92506,13948,2837,142,JavaScript,0.151,0.05,51004.8
+django,89696,17970,762,302,C++,0.2,0.396,50391.4
+react,84810,3748,254,379,TypeScript,0.044,1.492,43580.2
+numpy,78236,9215,103,388,JavaScript,0.118,3.767,41903.1
+tensorflow,67237,19826,267,287,JavaScript,0.295,1.075,39619.7
+vue,33098,7414,1193,377,Python,0.224,0.316,19011.8
+flask,29221,11129,887,47,C++,0.381,0.053,18126.6
+nextjs,13676,11863,2867,309,TypeScript,0.867,0.108,10970.3
+fastapi,5165,1076,817,111,JavaScript,0.208,0.136,3068.7

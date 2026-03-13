@@ -1,0 +1,25 @@
+[project]
+name = "github_stats"
+version = "0.1.0"
+description = "Dagster pipeline that collects and analyzes GitHub repository statistics"
+readme = "README.md"
+requires-python = ">=3.10,<3.15"
+dependencies = [
+    "dagster",
+    "dagster-cloud",
+    "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "dagster-webserver",
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling>=1.19.0"]
+build-backend = "hatchling.build"
+
+[tool.dagster]
+module_name = "github_stats.definitions"
+code_location_name = "github_stats"
